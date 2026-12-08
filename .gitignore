@@ -1,0 +1,10 @@
+# Wi-Fi credentials
+esp32/**/secrets.h
+# Models, logs and datasets stay on the Pi
+*.pth
+*.pt
+best_ncnn_model/
+visor_logs/
+can_dataset/
+__pycache__/
+*.pyc
